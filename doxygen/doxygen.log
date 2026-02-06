@@ -1,0 +1,9 @@
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/User.cpp:3: warning: documented symbol 'User::User' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/User.cpp:7: warning: documented symbol 'string User::getName' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Library.cpp:4: warning: documented symbol 'void Library::addBook' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Library.cpp:9: warning: documented symbol 'void Library::showBooks' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Book.cpp:3: warning: documented symbol 'Book::Book' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Book.cpp:8: warning: documented symbol 'string Book::getTitle' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Book.cpp:12: warning: documented symbol 'bool Book::isIssued' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Book.cpp:16: warning: documented symbol 'void Book::issueBook' was not declared or defined.
+C:/Users/junio/OneDrive/Desktop/OnlineLibrarSystem/OnlineLibrarySystem/Book.cpp:20: warning: documented symbol 'void Book::returnBook' was not declared or defined.

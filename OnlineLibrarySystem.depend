@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1770294162 source:c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\library.cpp
+	"Library.h"
+	<iostream>
+
+1770294150 c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\library.h
+	<vector>
+	"Book.h"
+
+1770359055 c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\book.h
+	<string>
+
+1743445502 source:c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\main.cpp
+	<iostream>
+
+1770294139 source:c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\user.cpp
+	"User.h"
+
+1770294123 c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\user.h
+	<string>
+
+1770359051 source:c:\users\junio\onedrive\desktop\onlinelibrarsystem\onlinelibrarysystem\book.cpp
+	"Book.h"
+
